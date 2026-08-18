@@ -1,0 +1,74 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Patients
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote Patients (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Patients
+
+NOTE: PROC PRINT completed: 20 observations printed, 9 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA Clean_Data
+
+
+NOTE: Read 20 rows from Patients.
+NOTE: Wrote Clean_Data (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Clean_Data
+
+NOTE: PROC PRINT completed: 20 observations printed, 9 variables
+NOTE: DATA Clean_Data
+
+
+NOTE: Read 20 rows from Patients.
+NOTE: Wrote Clean_Data (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Clean_Data
+
+
+NOTE: Read 20 rows from Patients.
+NOTE: Wrote Clean_Data (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Clean_Data
+
+NOTE: DATA demo
+
+
+NOTE: Wrote demo (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demo2
+
+
+NOTE: Wrote demo2 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demo3
+
+
+NOTE: Wrote demo3 (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=demo
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC PRINT data=demo2
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: PROC PRINT data=demo3
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables

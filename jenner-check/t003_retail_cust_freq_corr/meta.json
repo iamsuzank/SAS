@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_retail_cust_freq_corr",
+  "source_file": "p1_EDA_Retail_Sales_Analysis/EDA_Retail_sales_analysis.sas",
+  "source_blob_sha": "deecca65a713c706d7e80e1d6a072a0735879e4e",
+  "source_commit": "ce11074d991c789807f072581a16f2b06b62c838",
+  "notes": "Region/source/gender/payment-type cleanup, PROC FREQ, SGPLOT bar charts, and the customer-transaction PROC SQL inner join, all reproduced from the source retail EDA script; the first 12 customers of custfile.csv and their matching transfile.csv rows were inlined via DATALINES since PROC IMPORT pointed at a local absolute path and the runner never uploads sibling data files. Two bare 'format <var>;' statements inside PROC SGPLOT (present in the source but not exercising any of its own data) were dropped after they hit a Jenner parser bug (see set/ regression test) unrelated to what this bundle demonstrates; everything else is unmodified. exit_code=1 with a 'Variable customer_id already exists' warning is expected and reproducible -- SELECT c.*, t.* on a shared join key duplicates that column, exactly as in the source script's own analytical_file step."
+}

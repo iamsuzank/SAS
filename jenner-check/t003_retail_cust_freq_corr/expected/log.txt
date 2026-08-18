@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cust
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote cust (12 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cust1
+
+
+NOTE: Read 12 rows from cust.
+NOTE: Wrote cust1 (12 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Distribution # of customers by region.
+NOTE: PROC SGPLOT data=cust1
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: DATA trans
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote trans (24 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Distribution # of transaction_type.
+NOTE: PROC SGPLOT data=trans
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SQL 
+
+WARNING: Variable customer_id already exists on file WORK.ANALYTICAL_FILE.
+NOTE: Table analytical_file created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Cust-Trans Combined File.
+NOTE: PROC PRINT data=analytical_file
+
+NOTE: PROC PRINT completed: 10 observations printed, 15 variables

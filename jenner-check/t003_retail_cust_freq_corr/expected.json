@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-18T18:25:00Z",
+  "_captured_run_id": "r_94b488d3340c47f2b07f9388c27b8227",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote cust (12 rows, 12 columns).",
+    "NOTE: Wrote cust1 (12 rows, 12 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote trans (24 rows, 4 columns).",
+    "NOTE: Table analytical_file created.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 15 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Variable customer_id already exists on file WORK.ANALYTICAL_FILE."]}
+}

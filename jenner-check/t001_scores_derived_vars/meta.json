@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scores_derived_vars",
+  "source_file": "BAN110/lecture5.sas",
+  "source_blob_sha": "62709a3d8888f6bab1d1bab366c35b96bbe2fbea",
+  "source_commit": "ce11074d991c789807f072581a16f2b06b62c838",
+  "notes": "Lecture excerpt deriving Min_Score three ways (nested MIN, MIN(of a-b), PROC MEANS) plus a Marks->Grade DATA step and PROC STANDARD mean-imputation of missing Marks; all datalines are verbatim from the source, no substitution needed since the section is self-contained."
+}
