@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T18:15:00Z",
+  "_captured_run_id": "r_d716d44ab13247d49ca36e0c7fffee73",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Patients (20 rows, 9 columns).",
+    "NOTE: PROC PRINT completed: 20 observations printed, 9 variables",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote demo3 (1 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

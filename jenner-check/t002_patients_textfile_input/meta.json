@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_patients_textfile_input",
+  "source_file": "BAN110/lecture2.sas",
+  "source_blob_sha": "cdb243b395a2f76f8c243bbf59909c21e7be6cf4",
+  "source_commit": "ce11074d991c789807f072581a16f2b06b62c838",
+  "notes": "Fixed-width @column INPUT, PROC FREQ, and string-cleaning (upcase/compbl/strip/compress) reproduced verbatim from the lecture; the source INFILE pointed at a local absolute path so the first 20 rows of this repo's own BAN110/Patients.txt were inlined via INFILE DATALINES instead (the runner never uploads sibling data files, only script text)."
+}
